@@ -1,0 +1,8 @@
+services:
+  bc_convert_client.credential:
+    class: Drupal\bc_convert_client\Service\CredentialFile
+    factory: ['Drupal\bc_convert_client\Service\CredentialFile', 'fromSettings']
+    arguments: ['%app.root%']
+  bc_convert_client.connection:
+    class: Drupal\bc_convert_client\Service\ConvertClient
+    arguments: ['@http_client', '@config.factory', '@bc_convert_client.credential']

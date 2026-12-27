@@ -1,0 +1,5 @@
+bc_convert_client.test:
+  route_name: bc_convert_client.test
+  title: 'Test saved connection'
+  appears_on:
+    - bc_convert_client.settings

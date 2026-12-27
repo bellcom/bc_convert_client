@@ -1,0 +1,7 @@
+bc_convert_client.settings:
+  type: config_object
+  label: 'BC Convert Client settings'
+  mapping:
+    base_url:
+      type: string
+      label: 'HTTPS base URL of the conversion service'

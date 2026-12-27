@@ -1,0 +1,5 @@
+name: BC Convert Client
+type: module
+description: 'Connects Drupal sites to the BC Convert document conversion API.'
+package: Bellcom
+core_version_requirement: '^10.3 || ^11'

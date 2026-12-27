@@ -1,0 +1,5 @@
+bc_convert_client.settings:
+  title: 'BC Convert Client'
+  description: 'Configure the connection to the conversion service.'
+  route_name: bc_convert_client.settings
+  parent: system.admin_config_services

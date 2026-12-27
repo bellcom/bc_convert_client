@@ -1,0 +1,19 @@
+bc_convert_client.settings:
+  path: '/admin/config/services/bc-convert-client'
+  defaults:
+    _form: '\Drupal\bc_convert_client\Form\SettingsForm'
+    _title: 'BC Convert Client'
+  requirements:
+    _permission: 'administer bc convert client'
+  options:
+    _admin_route: true
+bc_convert_client.test:
+  path: '/admin/config/services/bc-convert-client/test'
+  defaults:
+    _form: '\Drupal\bc_convert_client\Form\ConnectionTestForm'
+    _title: 'Test BC Convert connection'
+  requirements:
+    _permission: 'administer bc convert client'
+  options:
+    _admin_route: true
+    no_cache: true

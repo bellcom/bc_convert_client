@@ -1,0 +1,4 @@
+administer bc convert client:
+  title: 'Administer BC Convert Client'
+  description: 'Configure and test the external conversion service connection.'
+  restrict access: true
